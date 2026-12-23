@@ -1,0 +1,6 @@
+{
+  "name": "سبورة الصباح التفاعلية — Tr. Radwa El-Shafe'y",
+  "description": "منصة سبورة الصباح التفاعلية الشاملة للتعليم والرياضيات والعلوم والألعاب التفاعلية — Tr. Radwa El-Shafe'y (رضوى الشافعي)",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
