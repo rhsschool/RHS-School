@@ -6,7 +6,7 @@ import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
-  return {
+  return {BASE:'/RHS-SCHOOL/'}
     plugins: [
       react(),
       tailwindcss(),
